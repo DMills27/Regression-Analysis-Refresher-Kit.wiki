@@ -61,3 +61,5 @@ R has five basic or "atomic" classes of objects:
 > exp(y)
 [1]   2.718282   7.389056  20.085537  54.598150 148.413159
 ```
+
+##Reading Data into R
