@@ -62,4 +62,39 @@ R has five basic or "atomic" classes of objects:
 [1]   2.718282   7.389056  20.085537  54.598150 148.413159
 ```
 
-##Reading Data into R
+##Importing and Reading Data into R
+When performing statistical analyses, one often finds it necessary to import data from some external source. One need to ensure that R knows the location (directory) of your file. 
+
+This is easily done by going to the `change dir...` command found under File.
+
+![](http://www3.epa.gov/caddis/images/screenShot1.gif)
+
+One can check that they've selected the correct directory containing the required file by typing
+
+```R
+> getwd()
+[1] "C:/Users/Dominic/Documents"
+```
+
+To check that the required file is in the directory, type
+
+```R
+> dir()
+```
+which should list all the files within the directory.
+
+Now on to reading the file into R. Granted that we have selected the correct directory to import the file into R, simply type
+
+```R
+> x = read.table(file, header = T) #When importing a .txt file with tab spaced columns
+> x = read.csv(file, header = T)   #When importing a .csv file the delimiter in this is a comma
+```
+
+Notice the second argument is `header = T`. This simply means that we are assuming that there exists the relevant headings for the file we're trying to import. Also, remember to declare a variable  such  as the `x` or else the data with only be read and not saved anywhere in R. 
+
+*N.B:* Had we typed the command 
+```R
+> x = file.choose(new=F)
+```
+
+A command prompt would have appeared allowing us to select the file. One could have used this method to bypass the  changing directories to where the file is located.
