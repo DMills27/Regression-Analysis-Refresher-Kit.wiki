@@ -87,7 +87,7 @@ Now on to reading the file into R. Granted that we have selected the correct dir
 
 ```R
 > x = read.table(file, header = T) #When importing a .txt file with tab spaced columns
-> x = read.csv(file, header = T)   #When importing a .csv file the delimiter in this is a comma
+> x = read.csv(file, header = T)   #When importing a .csv file the delimiter in this case is a comma
 ```
 
 Notice the second argument is `header = T`. This simply means that we are assuming that there exists the relevant headings for the file we're trying to import. Also, remember to declare a variable  such  as the `x` or else the data with only be read and not saved anywhere in R. 
