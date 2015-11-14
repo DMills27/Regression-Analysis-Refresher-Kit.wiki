@@ -63,7 +63,7 @@ R has five basic or "atomic" classes of objects:
 ```
 
 ##Importing and Reading Data into R
-When performing statistical analyses, one often finds it necessary to import data from some external source. One need to ensure that R knows the location (directory) of your file. 
+When performing statistical analyses, one often finds it necessary to import data from some external source. One needs to ensure that R knows the location (directory) of your file. 
 
 This is easily done by going to the `change dir...` command found under File.
 
