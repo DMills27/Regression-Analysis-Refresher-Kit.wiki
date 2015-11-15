@@ -127,4 +127,4 @@ The following two examples showcase the `predict()` function. Notice that those 
 
 Finally, the last `predict()` function produces a  point estimate and the corresponding confidence interval around the point estimate of the displacement at 20. Take note that of the second parameter as the `data.frame()` [wrapper](https://en.wikipedia.org/wiki/Wrapper_function) is necessary for this to produce the correct output.
 
-#Multiple Linear Regression 
+###Multiple Linear Regression 
