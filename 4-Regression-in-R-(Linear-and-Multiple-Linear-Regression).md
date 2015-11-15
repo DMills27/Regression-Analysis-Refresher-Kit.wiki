@@ -1,5 +1,6 @@
 #Regression in R
 
+###Simple Linear Regression
 In this section we're going to discuss how to use R to perform tasks involving linear and multiple linear regression. We know from part 2 how to import data from a .csv or .txt file. So for the remainder of this section I will use the built-in data sets which R comes with. In particular, I'll be using the `mtcars` dataset.
 
 ```
@@ -65,4 +66,36 @@ we will obtain the linear model
 
 ![](http://mathurl.com/qhofqwd.png)
 
-As you should already know the coefficients were obtained through the linear least squares estimation. Having a linear model 
+As you should have already known the coefficients were obtained through [linear least squares estimation](https://en.wikipedia.org/wiki/Least_squares). Now, having obtained a linear model from our data set, we can now calculate a number of things using R built-in functions.
+
+Firstly, the `summary()` function, when applied to our linear model gives us a lot of information.
+
+```R
+> summary(Mod)
+
+Call:
+lm(formula = miles ~ displ)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-4.8922 -2.2022 -0.9631  1.6272  7.2305 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 29.599855   1.229720  24.070  < 2e-16 ***
+displ       -0.041215   0.004712  -8.747 9.38e-10 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1 
+
+Residual standard error: 3.251 on 30 degrees of freedom
+Multiple R-squared: 0.7183,     Adjusted R-squared: 0.709 
+F-statistic: 76.51 on 1 and 30 DF,  p-value: 9.38e-10 
+```  
+
+This table needs some explanation.
+
+The p-value here refers to the p-value used for a two-tail test, if you are conducting an experiment where a one tail test needs to be used this p-value needs to be divided by 2. 
+
+The `signif. codes` section refers to the range in which the respective values lie, for example, the significant code  `‘***’` means the range lies between 0 and 0.001 ,i.e, in the interval ![](http://mathurl.com/o7x5umy.png) and so on and so fourth. 
+
+**Prediction and Confidence intervals**
