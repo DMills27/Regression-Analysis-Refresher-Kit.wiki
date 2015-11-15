@@ -66,6 +66,7 @@ we will obtain the linear model
 
 ![](http://mathurl.com/qhofqwd.png)
 
+where ![](http://mathurl.com/kt496dt.png) is the number of miles traveled and ![](http://mathurl.com/2az2c7m.png) refers the displacement achieved.
 As you should have already known the coefficients were obtained through [linear least squares estimation](https://en.wikipedia.org/wiki/Least_squares). Now, having obtained a linear model from our data set, we can now calculate a number of things using R built-in functions.
 
 Firstly, the `summary()` function, when applied to our linear model gives us a lot of information.
@@ -99,3 +100,31 @@ The p-value here refers to the p-value used for a two-tail test, if you are cond
 The `signif. codes` section refers to the range in which the respective values lie, for example, the significant code  `‘***’` means the range lies between 0 and 0.001 ,i.e, in the interval ![](http://mathurl.com/o7x5umy.png) and so on and so fourth. 
 
 **Prediction and Confidence intervals**
+
+There are in general *two ways* to construct confidence intervals in R:
+* The function `confint()`,by default, would provide us with a 95% confidence interval for the coefficients of our linear model.
+* the function `predict()` can also be used used to generate prediction intervals.
+
+*Examples*
+```R
+> confint(Mod)
+                  2.5 %      97.5 %
+(Intercept) 27.08843246 32.11127705
+displ       -0.05083797 -0.03159227
+> confint(Mod, "displ",level=0.95)
+            2.5 %      97.5 %
+displ -0.05083797 -0.03159227
+> predict(Mod, interval="confidence",level=0.95)
+> predict(Mod, interval="prediction",level=0.95)
+> predict(Mod, data.frame(displ=20), interval="confidence",level=0.95)
+```
+
+In the first example we see `confint()` returning a 95% confidence interval (it's default action) for the parameters of our linear model. 
+
+In the second example, we've added an additional two parameters which is possible since `confin()` is an [overloaded function](https://en.wikipedia.org/wiki/Function_overloading). The `"displ"` parameter in this case restricts the confidence intervals to the coefficients of the response variable. It may seem trivial here but its use is more appreciated in the context of multiple regression where it would be possible to obtain confidence intervals for the coefficients for each of the response variables.
+
+The following two examples showcase the `predict()` function. Notice that those two functions will produce a list of fitted values and their corresponding confidence/prediction intervals. The fitted values are produced from the the values of the displacement under our linear model.
+
+Finally, the last `predict()` function produces a  point estimate and the corresponding confidence interval around the point estimate of the displacement at 20. Take note that of the second parameter as the `data.frame()` [wrapper](https://en.wikipedia.org/wiki/Wrapper_function) is necessary for this to produce the correct output.
+
+#Multiple Linear Regression 
