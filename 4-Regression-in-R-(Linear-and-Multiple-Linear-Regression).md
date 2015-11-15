@@ -123,7 +123,7 @@ In the first example we see `confint()` returning a 95% confidence interval (it'
 
 In the second example, we've added an additional two parameters which is possible since `confin()` is an [overloaded function](https://en.wikipedia.org/wiki/Function_overloading). The `"displ"` parameter in this case restricts the confidence intervals to the coefficients of the response variable. It may seem trivial here but its use is more appreciated in the context of multiple regression where it would be possible to obtain confidence intervals for the coefficients for each of the response variables.
 
-The following two examples showcase the `predict()` function. Notice that those two functions will produce a list of fitted values and their corresponding confidence/prediction intervals. The fitted values are produced from the the values of the displacement under our linear model.
+The two examples following the previously mentioned one showcase the `predict()` function. Notice that those two functions will produce a list of fitted values and their corresponding confidence/prediction intervals. The fitted values are produced from the the values of the displacement under our linear model.
 
 Finally, the last `predict()` function produces a  point estimate and the corresponding confidence interval around the point estimate of the displacement at 20. Take note that of the second parameter as the `data.frame()` [wrapper](https://en.wikipedia.org/wiki/Wrapper_function) is necessary for this to produce the correct output.
 
