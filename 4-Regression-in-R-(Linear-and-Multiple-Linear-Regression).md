@@ -103,7 +103,7 @@ The `signif. codes` section refers to the range in which the respective values l
 
 There are in general *two ways* to construct confidence intervals in R:
 * The function `confint()`,by default, would provide us with a 95% confidence interval for the coefficients of our linear model.
-* the function `predict()` can also be used used to generate prediction intervals.
+* the function `predict()` can also be used to generate prediction intervals.
 
 *Examples*
 ```R
