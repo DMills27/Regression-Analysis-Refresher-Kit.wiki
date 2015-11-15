@@ -1,6 +1,6 @@
 **Welcome to the Regression-Analysis-Refresher-Kit wiki!**
 
-The purpose of this repository is to aid you towards the completion of your end of semester regression analysis project.
+The purpose of this repository is to aid you in the completion of your end of semester regression analysis project.
 
 The scope of this is two-fold:
 
