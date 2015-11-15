@@ -90,11 +90,11 @@ Now on to reading the file into R. Granted that we have selected the correct dir
 > x = read.csv(file, header = T)   #When importing a .csv file the delimiter in this case is a comma
 ```
 
-Notice the second argument is `header = T`. This simply means that we are assuming that there exists the relevant headings for the file we're trying to import. Also, remember to declare a variable  such  as the `x` or else the data with only be read and not saved anywhere in R. 
+Notice the second argument is `header = T`. This simply means that we are assuming that there exists the relevant headings for the file we're trying to import. Also, remember to declare a variable  such  as `x` or else the data with only be read and not saved anywhere in R. 
 
 *N.B:* Had we typed the command 
 ```R
 > x = file.choose(new=F)
 ```
 
-A command prompt would have appeared allowing us to select the file. One could have used this method to bypass the  changing directories to where the file is located.
+A prompt would have appeared allowing us to select the file. One could have used this method to bypass the  changing directories to where the file is located.
