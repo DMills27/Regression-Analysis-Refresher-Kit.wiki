@@ -95,6 +95,19 @@ F-statistic: 76.51 on 1 and 30 DF,  p-value: 9.38e-10
 
 This table needs some explanation.
 
+Ideally, the regression residuals would have a perfect, normal distribution. These
+statistics help you identify possible deviations from normality. The orthogonal least squares (OLS) algorithm
+is mathematically guaranteed to produce residuals with a mean of zero. Hence the
+sign of the median indicates the skew’s direction, and the magnitude of the median
+indicates the extent. In this case the median is negative, which suggests some skew
+to the left.
+If the residuals have a nice, bell-shaped distribution, then the first quartile (1Q)
+and third quartile (3Q) should have about the same magnitude. In this example,
+the larger magnitude of 3Q versus 1Q (1.6272 versus -2.2022) indicates a slight
+skew to the right in our data, although the negative median makes the situation
+less clear-cut. The Min and Max residuals offer a quick way to detect extreme outliers in the data,
+since extreme outliers (in the response variable) produce large residuals.
+
 The p-value here refers to the p-value used for a two-tail test, if you are conducting an experiment where a one tail test needs to be used this p-value needs to be divided by 2. 
 
 The `signif. codes` section refers to the range in which the respective values lie, for example, the significant code  `‘***’` means the range lies between 0 and 0.001 ,i.e, in the interval ![](http://mathurl.com/o7x5umy.png) and so on and so fourth. 
