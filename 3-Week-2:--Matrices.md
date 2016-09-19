@@ -41,7 +41,11 @@ then `A` would have been the matrix
 [2,]    2    4    6
 ```
 
-Notice the difference in the ordering of the elements. When `byrow` is set to `FALSE` then it takes the vector and begins to fill the columns until it reaches a size is equal to `nrow` then begins filling a new column.
+Notice the difference in the ordering of the elements. When `byrow` is set to `FALSE` it takes the vector and begins to fill the columns until it reaches a size is equal to `nrow` then begins filling a new column until the matrix is completely filled. 
+
+##Operators on matrices
+
+Now that we know how to create a matrix in R, a natural question to ask would be: How do a perform certain matrix operations in R?
 
 
 
