@@ -41,7 +41,7 @@ then `A` would have been the matrix
 [2,]    2    4    6
 ```
 
-
+Notice the difference in the ordering elements. When `byrow` is set to `FALSE` then it takes 
 
 
 
