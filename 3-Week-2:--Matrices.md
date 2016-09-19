@@ -14,7 +14,13 @@ The simplest and most straightforward way to create a matrix in R is to use the 
 [2,]    4    5    6
 ```
 
+Notice that the `matrix()` function takes 4 arguments here, with the first being a vector of entries that we wish to fill our matrix with. Now, by using the help command on our matrix function
 
+```R
+> ?matrix()
+```
+
+we can find out what the remaining arguments do. 
 
 
 
