@@ -43,6 +43,14 @@ then `A` would have been the matrix
 
 Notice the difference in the ordering of the elements. When `byrow` is set to `FALSE` it takes the vector and begins to fill the columns until it reaches a size is equal to `nrow` then begins filling a new column until the matrix is completely filled. 
 
+Note to access elements in a matrix is done in a way similar to how one would access the elements in a vector, i.e.
+
+```
+> A[2, 1] #returns the entry in the 2nd row and 1st column
+> A[1, ] #returns the  entire first row
+> A[,3] #returns the entire third column
+```
+
 ##Operations on matrices
 
 Now that we know how to create a matrix in R, a natural question to ask would be: How do I perform certain matrix operations in R?
