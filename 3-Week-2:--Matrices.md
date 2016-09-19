@@ -2,5 +2,9 @@ Last week, we did a basic introduction to some of the data types and functions u
 
 Back to business! This week we will give a **basic overview of matrices** in R.
 
+###Matrices in R
+
+The simplest and must straightforward way to create a matrix in R is to use the `matrix()` function 
+
 
 
