@@ -21,13 +21,17 @@ Notice that the `matrix()` function takes 4 arguments here, with the first being
 ```
 
 we can find out what the remaining arguments do. So we now know that the 2nd and 3rd arguments specify the desired number of rows and columns, respectively. And the last argument has to be a boolean (TRUE/FALSE). If FALSE (the default argument) the matrix is filled by columns, otherwise the matrix is filled by rows. In other words, if we had written 
-```R
-A = matrix(c(1,2,3,4,5,6),nrow=2,ncol=3)
-``` or 
 
 ```R
 A = matrix(c(1,2,3,4,5,6),nrow=2,ncol=3,byrow = FALSE)
 ```
+
+or
+
+```R
+A = matrix(c(1,2,3,4,5,6),nrow=2,ncol=3)
+```
+
 
 
 
