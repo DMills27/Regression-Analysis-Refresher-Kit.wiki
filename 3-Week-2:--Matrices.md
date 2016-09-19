@@ -68,6 +68,12 @@ Now that we know how to create a matrix in R, a natural question to ask would be
 [3,]    5    6
 > c(A)  #transforms matrix into column vector
 [1] 1 2 3 4 5 6
+> B = matrix(c(4,2,3,9,5,10),nrow=2,ncol=3) #new matrix 
+> A+B   #matrix addition
+> A%*%t(B) #multiplies A by the transpose of B
+     [,1] [,2]
+[1,]   35   44
+[2,]   44   56
 ```
 
 
