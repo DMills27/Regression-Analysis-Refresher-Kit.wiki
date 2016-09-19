@@ -45,7 +45,7 @@ Notice the difference in the ordering of the elements. When `byrow` is set to `F
 
 Note to access elements in a matrix is done in a way similar to how one would access the elements in a vector, i.e.
 
-```
+```R
 > A[2, 1] #returns the entry in the 2nd row and 1st column
 > A[1, ] #returns the  entire first row
 > A[,3] #returns the entire third column
