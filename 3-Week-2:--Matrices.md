@@ -47,14 +47,28 @@ Note to access elements in a matrix is done in a way similar to how one would ac
 
 ```R
 > A[2, 1] #returns the entry in the 2nd row and 1st column
-> A[1, ] #returns the  entire first row
-> A[,3] #returns the entire third column
+> A[1, ]  #returns the  entire first row
+> A[,3]   #returns the entire third column
 ```
 
 ##Operations on matrices
 
 Now that we know how to create a matrix in R, a natural question to ask would be: How do I perform certain matrix operations in R?
 
+```R
+> A = matrix(c(1,2,3,4,5,6),nrow=2,ncol=3)
+> A
+     [,1] [,2] [,3]
+[1,]    1    3    5
+[2,]    2    4    6
+> t(A)  #finds the transpose
+     [,1] [,2]
+[1,]    1    2
+[2,]    3    4
+[3,]    5    6
+> c(A)  #transforms matrix into column vector
+[1] 1 2 3 4 5 6
+```
 
 
 
