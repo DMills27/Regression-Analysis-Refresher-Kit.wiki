@@ -26,7 +26,7 @@ we can find out what the remaining arguments do. So we now know that the 2nd and
 A = matrix(c(1,2,3,4,5,6),nrow=2,ncol=3,byrow = FALSE)
 ```
 
-or
+or simply,
 
 ```R
 A = matrix(c(1,2,3,4,5,6),nrow=2,ncol=3)
