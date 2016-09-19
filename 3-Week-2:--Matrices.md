@@ -43,9 +43,9 @@ then `A` would have been the matrix
 
 Notice the difference in the ordering of the elements. When `byrow` is set to `FALSE` it takes the vector and begins to fill the columns until it reaches a size is equal to `nrow` then begins filling a new column until the matrix is completely filled. 
 
-##Operators on matrices
+##Operations on matrices
 
-Now that we know how to create a matrix in R, a natural question to ask would be: How do a perform certain matrix operations in R?
+Now that we know how to create a matrix in R, a natural question to ask would be: How do I perform certain matrix operations in R?
 
 
 
