@@ -4,7 +4,13 @@ Back to business! This week we will give a **basic overview of matrices** in R.
 
 ###Matrices in R
 
-The simplest and must straightforward way to create a matrix in R is to use the `matrix()` function 
+The simplest and most straightforward way to create a matrix in R is to use the `matrix()` function. It's best to give an example of how this function is used to get the point across in this case.
+
+```R
+> A = matrix(c(2, 4, 3, 1, 5, 7),nrow=2,ncol=3,byrow = TRUE)
+```
+
+
 
 
 
